@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Login" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-04-28T09:20:28.264Z" hostname="DESKTOP-RDUVM8H" time="11.343">
+  <properties/>
+  <testcase name="Success login" classname="Login" time="2.19"/>
+  <testcase name="Login with correct email and wrong password #1" classname="Login" time="2.289"/>
+  <testcase name="Login with correct email and wrong password #2" classname="Login" time="2.244"/>
+  <testcase name="Login with correct email and wrong password #3" classname="Login" time="2.329"/>
+  <testcase name="Login with correct email and wrong password #4" classname="Login" time="2.289"/>
+  <system-out><![CDATA[
+@loginPositive
+?[1mScenario:?[22m Success login                             ?[90m# src/test/resources/features/login.feature:4?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m              ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launches_chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.user_opens_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Log in link?[39m                  ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_log_in_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct data?[39m                    ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_enters_correct_data()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla button?[39m                 ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies success message is displayed?[39m ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verifyMessage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser closes browser?[39m                         ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.close_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:28?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launches_chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.user_opens_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Log in link?[39m                            ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_log_in_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email             | password   |
+      | test222@gmail.com | Test123451 |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla button?[39m                           ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_error_Login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser closes browser?[39m                                   ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.close_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:29?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launches_chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.user_opens_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Log in link?[39m                            ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_log_in_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email             | password   |
+      | test222@gmail.com | test123451 |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla button?[39m                           ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_error_Login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser closes browser?[39m                                   ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.close_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:30?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launches_chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.user_opens_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Log in link?[39m                            ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_log_in_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email             | password    |
+      | test222@gmail.com | TEST123451! |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla button?[39m                           ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_error_Login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser closes browser?[39m                                   ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.close_browser()?[39m
+
+@wrongPassword
+?[1mScenario Outline:?[22m Login with correct email and wrong password ?[90m# src/test/resources/features/login.feature:31?[39m
+  ?[32m✔?[39m ?[32m?[1mGiven ?[22mUser launches Chrome browser?[39m                        ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.launches_chrome_browser()?[39m
+  ?[32m✔?[39m ?[32m?[1mWhen ?[22mUser opens ilcarro HomePage?[39m                          ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.user_opens_ilcarro_HomePage()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Log in link?[39m                            ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_log_in_link()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser enters correct email and wrong password?[39m          ?[90m# com.ilcarro.stepDefinitions.LoginSteps.enter_wrong_password(io.cucumber.datatable.DataTable)?[39m
+      | email             | password   |
+      | test222@gmail.com | Еуые12345! |
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser clicks on Yalla button?[39m                           ?[90m# com.ilcarro.stepDefinitions.LoginSteps.user_clicks_on_yalla_button()?[39m
+  ?[32m✔?[39m ?[32m?[1mThen ?[22mUser verifies error message is displayed?[39m             ?[90m# com.ilcarro.stepDefinitions.LoginSteps.verify_error_Login()?[39m
+  ?[32m✔?[39m ?[32m?[1mAnd ?[22mUser closes browser?[39m                                   ?[90m# com.ilcarro.stepDefinitions.HomePageSteps.close_browser()?[39m
+]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Apr. 28, 2026 11:20:29 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNUNG: Unable to find an exact match for CDP version 147, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 147
+Apr. 28, 2026 11:20:31 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNUNG: Unable to find an exact match for CDP version 147, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 147
+Apr. 28, 2026 11:20:33 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNUNG: Unable to find an exact match for CDP version 147, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 147
+Apr. 28, 2026 11:20:35 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNUNG: Unable to find an exact match for CDP version 147, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 147
+Apr. 28, 2026 11:20:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNUNG: Unable to find an exact match for CDP version 147, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 147
+]]></system-err>
+</testsuite>
